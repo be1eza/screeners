@@ -904,3 +904,10 @@ reset: false
 - [x] NYSE:IVR
 - [x] NASDAQ:BGLC
 - [x] NASDAQ:NXAT
+- [x] NASDAQ:NBIX
+- [x] NASDAQ:SAIL
+- [x] NASDAQ:TIGO
+- [x] NYSE:GEO
+- [x] NASDAQ:LIND
+- [x] NASDAQ:CIRC
+- [x] NASDAQ:BGL
