@@ -216,3 +216,6 @@ reset: false
 - [x] NYSE:RSKD
 - [x] NYSE:BRBR
 - [x] NASDAQ:UPBD
+- [x] NASDAQ:AZTA
+- [x] NYSE:HLF
+- [x] NASDAQ:LIND
