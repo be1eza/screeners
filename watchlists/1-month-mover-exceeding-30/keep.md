@@ -289,3 +289,4 @@ reset: false
 - [x] NYSE:GPGI
 - [x] NASDAQ:CHTR
 - [x] NYSE:WWW
+- [x] NYSE:HLF
