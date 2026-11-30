@@ -338,3 +338,12 @@ reset: false
 - [x] NASDAQ:CSGP
 - [x] NASDAQ:AYA
 - [x] NYSE:FOUR
+- [x] NASDAQ:AXON
+- [x] NASDAQ:ACCV
+- [x] NYSE:TEX
+- [x] NYSE:CDE
+- [x] NYSE:SA
+- [x] NASDAQ:NVDA
+- [x] NASDAQ:AMSC
+- [x] NASDAQ:SYM
+- [x] NASDAQ:LIND
