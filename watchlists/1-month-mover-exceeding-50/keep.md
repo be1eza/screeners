@@ -118,3 +118,4 @@ reset: false
 - [x] NYSE:FUN
 - [x] NYSE:BRBR
 - [x] NASDAQ:LFTO
+- [x] NASDAQ:RIOT
