@@ -347,3 +347,4 @@ reset: false
 - [x] NASDAQ:AMSC
 - [x] NASDAQ:SYM
 - [x] NASDAQ:LIND
+- [x] NYSE:SSMR
