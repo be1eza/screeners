@@ -911,3 +911,7 @@ reset: false
 - [x] NASDAQ:LIND
 - [x] NASDAQ:CIRC
 - [x] NASDAQ:BGL
+- [x] NYSE:SN
+- [x] NASDAQ:FLNC
+- [x] NYSE:GLAS
+- [x] NASDAQ:BAOS
