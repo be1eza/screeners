@@ -290,3 +290,6 @@ reset: false
 - [x] NASDAQ:CHTR
 - [x] NYSE:WWW
 - [x] NYSE:HLF
+- [x] NASDAQ:MGNI
+- [x] NYSE:ARDT
+- [x] NASDAQ:LSCC
