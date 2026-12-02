@@ -348,3 +348,9 @@ reset: false
 - [x] NASDAQ:SYM
 - [x] NASDAQ:LIND
 - [x] NYSE:SSMR
+- [x] NYSE:MTZ
+- [x] NASDAQ:STRL
+- [x] NYSE:LBRT
+- [x] NYSE:BB
+- [x] NASDAQ:INIO
+- [x] NASDAQ:MWH
