@@ -293,3 +293,7 @@ reset: false
 - [x] NASDAQ:MGNI
 - [x] NYSE:ARDT
 - [x] NASDAQ:LSCC
+- [x] NYSE:SPHR
+- [x] NASDAQ:QNT
+- [x] NYSE:BB
+- [x] NASDAQ:MWH
