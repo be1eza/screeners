@@ -915,3 +915,9 @@ reset: false
 - [x] NASDAQ:FLNC
 - [x] NYSE:GLAS
 - [x] NASDAQ:BAOS
+- [x] NASDAQ:BTQ
+- [x] NASDAQ:ASPI
+- [x] NASDAQ:VGAS
+- [x] NASDAQ:EZGO
+- [x] NASDAQ:BYAH
+- [x] NASDAQ:TWG
