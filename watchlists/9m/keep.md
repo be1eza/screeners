@@ -921,3 +921,16 @@ reset: false
 - [x] NASDAQ:EZGO
 - [x] NASDAQ:BYAH
 - [x] NASDAQ:TWG
+- [x] NYSE:NET
+- [x] NASDAQ:FTNT
+- [x] NASDAQ:LSCC
+- [x] NASDAQ:QNT
+- [x] NASDAQ:VRNS
+- [x] NYSE:MPT
+- [x] NASDAQ:XNDU
+- [x] NASDAQ:ARDX
+- [x] NASDAQ:SVAQ
+- [x] NASDAQ:INV
+- [x] NASDAQ:CCTG
+- [x] NASDAQ:AUID
+- [x] NASDAQ:QCLS
