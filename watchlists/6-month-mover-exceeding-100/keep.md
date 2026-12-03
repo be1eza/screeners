@@ -144,3 +144,5 @@ reset: false
 - [x] NYSE:GKOS
 - [x] NYSE:ANF
 - [x] NYSE:ELF
+- [x] NYSE:NIQ
+- [x] NASDAQ:ZS
