@@ -219,3 +219,4 @@ reset: false
 - [x] NASDAQ:AZTA
 - [x] NYSE:HLF
 - [x] NASDAQ:LIND
+- [x] NYSE:ARDT
