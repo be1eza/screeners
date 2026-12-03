@@ -119,3 +119,4 @@ reset: false
 - [x] NYSE:BRBR
 - [x] NASDAQ:LFTO
 - [x] NASDAQ:RIOT
+- [x] NASDAQ:QNT
