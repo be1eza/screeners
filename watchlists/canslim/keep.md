@@ -202,3 +202,5 @@ reset: false
 - [x] NASDAQ:GLBE
 - [x] NYSE:BVN
 - [x] NASDAQ:SMTC
+- [x] NYSE:HAWK
+- [x] NASDAQ:CLMT
