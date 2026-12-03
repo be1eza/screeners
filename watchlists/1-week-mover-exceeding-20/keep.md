@@ -354,3 +354,12 @@ reset: false
 - [x] NYSE:BB
 - [x] NASDAQ:INIO
 - [x] NASDAQ:MWH
+- [x] NYSE:ANET
+- [x] NYSE:PWR
+- [x] NYSE:CRS
+- [x] NASDAQ:CHA
+- [x] NASDAQ:ALGM
+- [x] NASDAQ:DDOG
+- [x] NASDAQ:CRWD
+- [x] NASDAQ:PANW
+- [x] NASDAQ:SAIL
