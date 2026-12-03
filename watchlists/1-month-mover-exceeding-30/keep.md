@@ -297,3 +297,5 @@ reset: false
 - [x] NASDAQ:QNT
 - [x] NYSE:BB
 - [x] NASDAQ:MWH
+- [x] NYSE:NET
+- [x] NASDAQ:PANW
