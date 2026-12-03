@@ -141,3 +141,5 @@ reset: false
 - [x] NYSE:RSKD
 - [x] NASDAQ:PGY
 - [x] NYSE:CXW
+- [x] NASDAQ:VCYT
+- [x] NASDAQ:AMBA
