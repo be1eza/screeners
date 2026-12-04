@@ -120,3 +120,5 @@ reset: false
 - [x] NASDAQ:LFTO
 - [x] NASDAQ:RIOT
 - [x] NASDAQ:QNT
+- [x] NYSE:AVEX
+- [x] NASDAQ:TLS
