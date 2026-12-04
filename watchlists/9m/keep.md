@@ -934,3 +934,8 @@ reset: false
 - [x] NASDAQ:CCTG
 - [x] NASDAQ:AUID
 - [x] NASDAQ:QCLS
+- [x] NASDAQ:DOCU
+- [x] NASDAQ:AKAM
+- [x] NASDAQ:QXL
+- [x] NASDAQ:GOVX
+- [x] NASDAQ:FGL
