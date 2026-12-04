@@ -220,3 +220,5 @@ reset: false
 - [x] NYSE:HLF
 - [x] NASDAQ:LIND
 - [x] NYSE:ARDT
+- [x] NYSE:ENOV
+- [x] NASDAQ:TLS
