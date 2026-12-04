@@ -363,3 +363,5 @@ reset: false
 - [x] NASDAQ:CRWD
 - [x] NASDAQ:PANW
 - [x] NASDAQ:SAIL
+- [x] NYSE:SG
+- [x] NASDAQ:AKAM
