@@ -146,3 +146,4 @@ reset: false
 - [x] NYSE:ELF
 - [x] NYSE:NIQ
 - [x] NASDAQ:ZS
+- [x] NASDAQ:TLS
