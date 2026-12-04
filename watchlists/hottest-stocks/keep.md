@@ -143,3 +143,4 @@ reset: false
 - [x] NYSE:CXW
 - [x] NASDAQ:VCYT
 - [x] NASDAQ:AMBA
+- [x] NASDAQ:NTSK
