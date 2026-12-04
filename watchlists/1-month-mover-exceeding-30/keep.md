@@ -299,3 +299,6 @@ reset: false
 - [x] NASDAQ:MWH
 - [x] NYSE:NET
 - [x] NASDAQ:PANW
+- [x] NASDAQ:AAON
+- [x] NYSE:MOD
+- [x] NASDAQ:TLS
