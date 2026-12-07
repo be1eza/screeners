@@ -144,3 +144,4 @@ reset: false
 - [x] NASDAQ:VCYT
 - [x] NASDAQ:AMBA
 - [x] NASDAQ:NTSK
+- [x] NYSE:CTRI
