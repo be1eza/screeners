@@ -122,3 +122,7 @@ reset: false
 - [x] NASDAQ:QNT
 - [x] NYSE:AVEX
 - [x] NASDAQ:TLS
+- [x] NYSE:MOD
+- [x] NYSE:ATEN
+- [x] NYSE:S
+- [x] NASDAQ:FRVO
