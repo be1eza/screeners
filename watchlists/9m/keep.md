@@ -939,3 +939,6 @@ reset: false
 - [x] NASDAQ:QXL
 - [x] NASDAQ:GOVX
 - [x] NASDAQ:FGL
+- [x] NASDAQ:JLHL
+- [x] NASDAQ:ICCM
+- [x] NASDAQ:CHGA
