@@ -147,3 +147,6 @@ reset: false
 - [x] NYSE:NIQ
 - [x] NASDAQ:ZS
 - [x] NASDAQ:TLS
+- [x] NASDAQ:ATRC
+- [x] NYSE:BRBR
+- [x] NYSE:S
