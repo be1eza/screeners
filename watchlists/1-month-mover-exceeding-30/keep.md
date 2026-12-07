@@ -302,3 +302,7 @@ reset: false
 - [x] NASDAQ:AAON
 - [x] NYSE:MOD
 - [x] NASDAQ:TLS
+- [x] NASDAQ:EXTR
+- [x] TXSE:CECO
+- [x] NYSE:GEO
+- [x] NASDAQ:AKAM
