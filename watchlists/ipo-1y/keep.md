@@ -68,3 +68,4 @@ reset: false
 - [x] NYSE:VYLR
 - [x] NASDAQ:LIFE
 - [x] NASDAQ:ACCV
+- [x] NASDAQ:ANT
