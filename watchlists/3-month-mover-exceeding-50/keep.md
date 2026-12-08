@@ -222,3 +222,5 @@ reset: false
 - [x] NYSE:ARDT
 - [x] NYSE:ENOV
 - [x] NASDAQ:TLS
+- [x] NYSE:RBLX
+- [x] NYSE:ATEN
