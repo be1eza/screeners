@@ -365,3 +365,5 @@ reset: false
 - [x] NASDAQ:SAIL
 - [x] NYSE:SG
 - [x] NASDAQ:AKAM
+- [x] NASDAQ:FTNT
+- [x] NASDAQ:CHTR
