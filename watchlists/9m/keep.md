@@ -942,3 +942,8 @@ reset: false
 - [x] NASDAQ:JLHL
 - [x] NASDAQ:ICCM
 - [x] NASDAQ:CHGA
+- [x] NASDAQ:LUMN
+- [x] AMEX:MYND
+- [x] NASDAQ:MYSE
+- [x] NASDAQ:RMSG
+- [x] NASDAQ:RAYA
