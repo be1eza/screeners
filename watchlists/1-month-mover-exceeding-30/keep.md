@@ -306,3 +306,4 @@ reset: false
 - [x] TXSE:CECO
 - [x] NYSE:GEO
 - [x] NASDAQ:AKAM
+- [x] NASDAQ:FTNT
