@@ -126,3 +126,7 @@ reset: false
 - [x] NYSE:ATEN
 - [x] NYSE:S
 - [x] NASDAQ:FRVO
+- [x] NASDAQ:AAON
+- [x] NASDAQ:FTNT
+- [x] NASDAQ:PANW
+- [x] NASDAQ:CHTR
