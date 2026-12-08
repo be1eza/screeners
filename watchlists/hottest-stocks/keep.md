@@ -145,3 +145,4 @@ reset: false
 - [x] NASDAQ:AMBA
 - [x] NASDAQ:NTSK
 - [x] NYSE:CTRI
+- [x] NYSE:BKV
