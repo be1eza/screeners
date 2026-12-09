@@ -224,3 +224,5 @@ reset: false
 - [x] NASDAQ:TLS
 - [x] NYSE:RBLX
 - [x] NYSE:ATEN
+- [x] NASDAQ:LFTO
+- [x] NYSE:MOD
