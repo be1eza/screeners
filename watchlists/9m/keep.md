@@ -947,3 +947,6 @@ reset: false
 - [x] NASDAQ:MYSE
 - [x] NASDAQ:RMSG
 - [x] NASDAQ:RAYA
+- [x] NASDAQ:NAVN
+- [x] NYSE:RXO
+- [x] NYSE:NUS
