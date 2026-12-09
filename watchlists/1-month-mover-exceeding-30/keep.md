@@ -307,3 +307,4 @@ reset: false
 - [x] NYSE:GEO
 - [x] NASDAQ:AKAM
 - [x] NASDAQ:FTNT
+- [x] NASDAQ:AXON
