@@ -950,3 +950,6 @@ reset: false
 - [x] NASDAQ:NAVN
 - [x] NYSE:RXO
 - [x] NYSE:NUS
+- [x] NASDAQ:YSXT
+- [x] NASDAQ:YXT
+- [x] NASDAQ:NXL
