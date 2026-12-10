@@ -44,3 +44,4 @@ reset: false
 - [x] NYSE:DFH
 - [x] NYSE:WHR
 - [x] NYSE:FOUR
+- [x] NASDAQ:HYMC
