@@ -308,3 +308,4 @@ reset: false
 - [x] NASDAQ:AKAM
 - [x] NASDAQ:FTNT
 - [x] NASDAQ:AXON
+- [x] NASDAQ:PAYS
