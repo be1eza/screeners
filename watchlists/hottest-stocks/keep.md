@@ -146,3 +146,4 @@ reset: false
 - [x] NASDAQ:NTSK
 - [x] NYSE:CTRI
 - [x] NYSE:BKV
+- [x] NASDAQ:NAVN
