@@ -367,3 +367,4 @@ reset: false
 - [x] NASDAQ:AKAM
 - [x] NASDAQ:FTNT
 - [x] NASDAQ:CHTR
+- [x] NASDAQ:AGLT
