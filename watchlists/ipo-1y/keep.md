@@ -69,3 +69,4 @@ reset: false
 - [x] NASDAQ:LIFE
 - [x] NASDAQ:ACCV
 - [x] NASDAQ:ANT
+- [x] NASDAQ:AGLT
