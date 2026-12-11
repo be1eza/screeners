@@ -953,3 +953,11 @@ reset: false
 - [x] NASDAQ:YSXT
 - [x] NASDAQ:YXT
 - [x] NASDAQ:NXL
+- [x] NASDAQ:NXDR
+- [x] NASDAQ:QFIN
+- [x] NASDAQ:SWRD
+- [x] NASDAQ:SFIX
+- [x] NYSE:CABO
+- [x] NASDAQ:PMEC
+- [x] NASDAQ:XTLB
+- [x] NASDAQ:GVH
