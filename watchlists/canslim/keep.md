@@ -204,3 +204,4 @@ reset: false
 - [x] NASDAQ:SMTC
 - [x] NYSE:HAWK
 - [x] NASDAQ:CLMT
+- [x] NASDAQ:SITM
