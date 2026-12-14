@@ -368,3 +368,4 @@ reset: false
 - [x] NASDAQ:FTNT
 - [x] NASDAQ:CHTR
 - [x] NASDAQ:AGLT
+- [x] NYSE:UTI
