@@ -309,3 +309,4 @@ reset: false
 - [x] NASDAQ:FTNT
 - [x] NASDAQ:AXON
 - [x] NASDAQ:PAYS
+- [x] NASDAQ:AGLT
