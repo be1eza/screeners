@@ -961,3 +961,8 @@ reset: false
 - [x] NASDAQ:PMEC
 - [x] NASDAQ:XTLB
 - [x] NASDAQ:GVH
+- [x] NYSE:SKYD
+- [x] NYSE:PRM
+- [x] NASDAQ:ESYN
+- [x] NASDAQ:MSAI
+- [x] NASDAQ:GNLN
