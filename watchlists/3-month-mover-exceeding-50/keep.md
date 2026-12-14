@@ -226,3 +226,4 @@ reset: false
 - [x] NYSE:ATEN
 - [x] NASDAQ:LFTO
 - [x] NYSE:MOD
+- [x] NASDAQ:PRCT
