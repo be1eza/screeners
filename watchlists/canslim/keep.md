@@ -205,3 +205,4 @@ reset: false
 - [x] NYSE:HAWK
 - [x] NASDAQ:CLMT
 - [x] NASDAQ:SITM
+- [x] NYSE:ORCL
