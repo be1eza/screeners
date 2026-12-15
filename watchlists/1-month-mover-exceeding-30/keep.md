@@ -310,3 +310,5 @@ reset: false
 - [x] NASDAQ:AXON
 - [x] NASDAQ:PAYS
 - [x] NASDAQ:AGLT
+- [x] NASDAQ:VCYT
+- [x] NASDAQ:FFIV
