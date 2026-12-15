@@ -966,3 +966,7 @@ reset: false
 - [x] NASDAQ:ESYN
 - [x] NASDAQ:MSAI
 - [x] NASDAQ:GNLN
+- [x] NASDAQ:RLAY
+- [x] NASDAQ:KDK
+- [x] NASDAQ:PPCB
+- [x] NASDAQ:NWGL
