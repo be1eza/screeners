@@ -45,3 +45,4 @@ reset: false
 - [x] NYSE:WHR
 - [x] NYSE:FOUR
 - [x] NASDAQ:HYMC
+- [x] NYSE:RH
