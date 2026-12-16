@@ -130,3 +130,5 @@ reset: false
 - [x] NASDAQ:FTNT
 - [x] NASDAQ:PANW
 - [x] NASDAQ:CHTR
+- [x] NYSE:RBLX
+- [x] NASDAQ:LSCC
