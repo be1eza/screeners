@@ -970,3 +970,8 @@ reset: false
 - [x] NASDAQ:KDK
 - [x] NASDAQ:PPCB
 - [x] NASDAQ:NWGL
+- [x] NASDAQ:ALKS
+- [x] NASDAQ:CRTO
+- [x] NASDAQ:NHP
+- [x] NASDAQ:ALLO
+- [x] NYSE:SKIL
