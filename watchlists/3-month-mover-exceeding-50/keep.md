@@ -227,3 +227,4 @@ reset: false
 - [x] NASDAQ:LFTO
 - [x] NYSE:MOD
 - [x] NASDAQ:PRCT
+- [x] NASDAQ:LSCC
