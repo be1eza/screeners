@@ -132,3 +132,4 @@ reset: false
 - [x] NASDAQ:CHTR
 - [x] NYSE:RBLX
 - [x] NASDAQ:LSCC
+- [x] NASDAQ:AGLT
