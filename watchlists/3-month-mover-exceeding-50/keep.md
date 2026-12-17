@@ -228,3 +228,4 @@ reset: false
 - [x] NYSE:MOD
 - [x] NASDAQ:PRCT
 - [x] NASDAQ:LSCC
+- [x] NASDAQ:CRTO
