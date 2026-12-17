@@ -370,3 +370,11 @@ reset: false
 - [x] NASDAQ:AGLT
 - [x] NYSE:UTI
 - [x] NASDAQ:FRNM
+- [x] NASDAQ:SHOE
+- [x] NYSE:TRLV
+- [x] NASDAQ:CMPS
+- [x] NASDAQ:ALMR
+- [x] NYSE:OFRM
+- [x] NASDAQ:ARM
+- [x] NASDAQ:AVGO
+- [x] NASDAQ:SITM
