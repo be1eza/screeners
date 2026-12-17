@@ -975,3 +975,8 @@ reset: false
 - [x] NASDAQ:NHP
 - [x] NASDAQ:ALLO
 - [x] NYSE:SKIL
+- [x] NYSE:WOLF
+- [x] NASDAQ:WIMI
+- [x] NASDAQ:HOLO
+- [x] NASDAQ:BNKK
+- [x] NASDAQ:CSAI
