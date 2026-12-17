@@ -312,3 +312,6 @@ reset: false
 - [x] NASDAQ:AGLT
 - [x] NASDAQ:VCYT
 - [x] NASDAQ:FFIV
+- [x] NASDAQ:CRTO
+- [x] NASDAQ:WDC
+- [x] NASDAQ:ACCV
