@@ -150,3 +150,4 @@ reset: false
 - [x] NASDAQ:ATRC
 - [x] NYSE:BRBR
 - [x] NYSE:S
+- [x] NASDAQ:SAIL
