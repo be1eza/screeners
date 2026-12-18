@@ -378,3 +378,6 @@ reset: false
 - [x] NASDAQ:ARM
 - [x] NASDAQ:AVGO
 - [x] NASDAQ:SITM
+- [x] NYSE:LMND
+- [x] NASDAQ:NTAP
+- [x] NYSE:KODK
