@@ -206,3 +206,7 @@ reset: false
 - [x] NASDAQ:CLMT
 - [x] NASDAQ:SITM
 - [x] NYSE:ORCL
+- [x] NYSE:WBI
+- [x] NYSE:WHD
+- [x] NYSE:INSW
+- [x] NYSE:DK
