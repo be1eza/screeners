@@ -315,3 +315,4 @@ reset: false
 - [x] NASDAQ:CRTO
 - [x] NASDAQ:WDC
 - [x] NASDAQ:ACCV
+- [x] NASDAQ:QBTS
