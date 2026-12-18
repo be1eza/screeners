@@ -133,3 +133,6 @@ reset: false
 - [x] NYSE:RBLX
 - [x] NASDAQ:LSCC
 - [x] NASDAQ:AGLT
+- [x] NYSE:IONQ
+- [x] NASDAQ:RGTI
+- [x] NASDAQ:CBRS
