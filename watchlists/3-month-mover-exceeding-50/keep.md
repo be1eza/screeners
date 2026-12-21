@@ -229,3 +229,4 @@ reset: false
 - [x] NASDAQ:PRCT
 - [x] NASDAQ:LSCC
 - [x] NASDAQ:CRTO
+- [x] NASDAQ:APP
