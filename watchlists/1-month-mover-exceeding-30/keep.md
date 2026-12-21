@@ -316,3 +316,5 @@ reset: false
 - [x] NASDAQ:WDC
 - [x] NASDAQ:ACCV
 - [x] NASDAQ:QBTS
+- [x] NYSE:GRND
+- [x] NASDAQ:SHOP
