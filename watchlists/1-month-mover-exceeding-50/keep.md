@@ -136,3 +136,7 @@ reset: false
 - [x] NYSE:IONQ
 - [x] NASDAQ:RGTI
 - [x] NASDAQ:CBRS
+- [x] NASDAQ:SHAZ
+- [x] NASDAQ:ARQQ
+- [x] NYSE:BB
+- [x] NASDAQ:PAYS
