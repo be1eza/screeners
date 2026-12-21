@@ -147,3 +147,7 @@ reset: false
 - [x] NYSE:CTRI
 - [x] NYSE:BKV
 - [x] NASDAQ:NAVN
+- [x] NYSE:SNOW
+- [x] NYSE:TWLO
+- [x] NYSE:ZETA
+- [x] NASDAQ:SYM
