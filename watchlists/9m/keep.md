@@ -1005,3 +1005,10 @@ reset: false
 - [x] NASDAQ:PUSA
 - [x] NASDAQ:CMPX
 - [x] AMEX:SER
+- [x] NYSE:MIAX
+- [x] NYSE:NG
+- [x] NASDAQ:SANA
+- [x] NASDAQ:PSEC
+- [x] NASDAQ:CSBR
+- [x] NASDAQ:IPDN
+- [x] NASDAQ:VRAX
