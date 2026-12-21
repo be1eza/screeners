@@ -381,3 +381,5 @@ reset: false
 - [x] NYSE:LMND
 - [x] NASDAQ:NTAP
 - [x] NYSE:KODK
+- [x] NYSE:RDDT
+- [x] NASDAQ:PAYS
