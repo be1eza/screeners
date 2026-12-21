@@ -210,3 +210,4 @@ reset: false
 - [x] NYSE:WHD
 - [x] NYSE:INSW
 - [x] NYSE:DK
+- [x] NASDAQ:CRWD
