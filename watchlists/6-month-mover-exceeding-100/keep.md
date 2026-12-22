@@ -151,3 +151,4 @@ reset: false
 - [x] NYSE:BRBR
 - [x] NYSE:S
 - [x] NASDAQ:SAIL
+- [x] NYSE:CHPT
