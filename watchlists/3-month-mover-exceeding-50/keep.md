@@ -230,3 +230,4 @@ reset: false
 - [x] NASDAQ:LSCC
 - [x] NASDAQ:CRTO
 - [x] NASDAQ:APP
+- [x] NASDAQ:CHTR
