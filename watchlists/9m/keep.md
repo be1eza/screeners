@@ -1012,3 +1012,6 @@ reset: false
 - [x] NASDAQ:CSBR
 - [x] NASDAQ:IPDN
 - [x] NASDAQ:VRAX
+- [x] NYSE:FLO
+- [x] NYSE:UAMY
+- [x] NASDAQ:JUNS
