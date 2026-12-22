@@ -140,3 +140,7 @@ reset: false
 - [x] NASDAQ:ARQQ
 - [x] NYSE:BB
 - [x] NASDAQ:PAYS
+- [x] NASDAQ:CRTO
+- [x] NASDAQ:AVAV
+- [x] NYSE:UTI
+- [x] NASDAQ:ANT
