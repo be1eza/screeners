@@ -151,3 +151,4 @@ reset: false
 - [x] NYSE:TWLO
 - [x] NYSE:ZETA
 - [x] NASDAQ:SYM
+- [x] NASDAQ:SUPN
