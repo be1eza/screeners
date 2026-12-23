@@ -383,3 +383,4 @@ reset: false
 - [x] NYSE:KODK
 - [x] NYSE:RDDT
 - [x] NASDAQ:PAYS
+- [x] NYSE:WNC
