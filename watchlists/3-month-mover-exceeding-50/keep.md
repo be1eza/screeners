@@ -231,3 +231,4 @@ reset: false
 - [x] NASDAQ:CRTO
 - [x] NASDAQ:APP
 - [x] NASDAQ:CHTR
+- [x] NASDAQ:REAL
