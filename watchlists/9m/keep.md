@@ -1015,3 +1015,7 @@ reset: false
 - [x] NYSE:FLO
 - [x] NYSE:UAMY
 - [x] NASDAQ:JUNS
+- [x] NASDAQ:ANT
+- [x] NASDAQ:GRSD
+- [x] NASDAQ:HTCR
+- [x] NASDAQ:EHGO
