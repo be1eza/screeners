@@ -1019,3 +1019,9 @@ reset: false
 - [x] NASDAQ:GRSD
 - [x] NASDAQ:HTCR
 - [x] NASDAQ:EHGO
+- [x] NASDAQ:CMRC
+- [x] NASDAQ:RGP
+- [x] NASDAQ:CLRB
+- [x] NASDAQ:AXNX
+- [x] NASDAQ:SGLY
+- [x] NASDAQ:JDZG
