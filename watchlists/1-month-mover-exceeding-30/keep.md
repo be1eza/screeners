@@ -335,3 +335,4 @@ reset: false
 - [x] NASDAQ:ANT
 - [x] NYSE:KODK
 - [x] NASDAQ:AMSC
+- [x] NASDAQ:INIO
