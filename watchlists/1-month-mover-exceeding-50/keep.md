@@ -144,3 +144,4 @@ reset: false
 - [x] NASDAQ:AVAV
 - [x] NYSE:UTI
 - [x] NASDAQ:ANT
+- [x] NASDAQ:ACCV
