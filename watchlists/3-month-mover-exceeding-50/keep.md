@@ -232,3 +232,4 @@ reset: false
 - [x] NASDAQ:APP
 - [x] NASDAQ:CHTR
 - [x] NASDAQ:REAL
+- [x] NASDAQ:PLAY
