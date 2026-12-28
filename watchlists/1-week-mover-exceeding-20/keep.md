@@ -384,3 +384,4 @@ reset: false
 - [x] NYSE:RDDT
 - [x] NASDAQ:PAYS
 - [x] NYSE:WNC
+- [x] NASDAQ:PLAY
