@@ -336,3 +336,5 @@ reset: false
 - [x] NYSE:KODK
 - [x] NASDAQ:AMSC
 - [x] NASDAQ:INIO
+- [x] NASDAQ:PLAY
+- [x] NASDAQ:CHA
