@@ -46,3 +46,7 @@ reset: false
 - [x] NYSE:FOUR
 - [x] NASDAQ:HYMC
 - [x] NYSE:RH
+- [x] NASDAQ:AXTI
+- [x] NASDAQ:QMCO
+- [x] NASDAQ:SYM
+- [x] NASDAQ:UROY
