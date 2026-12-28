@@ -145,3 +145,5 @@ reset: false
 - [x] NYSE:UTI
 - [x] NASDAQ:ANT
 - [x] NASDAQ:ACCV
+- [x] NASDAQ:PLAY
+- [x] NYSE:WOLF
