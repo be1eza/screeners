@@ -1025,3 +1025,8 @@ reset: false
 - [x] NASDAQ:AXNX
 - [x] NASDAQ:SGLY
 - [x] NASDAQ:JDZG
+- [x] NASDAQ:CNDT
+- [x] NASDAQ:CTW
+- [x] NYSE:RFL
+- [x] NASDAQ:BDAI
+- [x] AMEX:TMDE
