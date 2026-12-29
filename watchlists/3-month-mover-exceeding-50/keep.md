@@ -233,3 +233,5 @@ reset: false
 - [x] NASDAQ:CHTR
 - [x] NASDAQ:REAL
 - [x] NASDAQ:PLAY
+- [x] NYSE:UTI
+- [x] NYSE:PAR
