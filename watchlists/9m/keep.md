@@ -1030,3 +1030,10 @@ reset: false
 - [x] NYSE:RFL
 - [x] NASDAQ:BDAI
 - [x] AMEX:TMDE
+- [x] NASDAQ:XE
+- [x] NASDAQ:YDDL
+- [x] NYSE:YRD
+- [x] NASDAQ:SEED
+- [x] NASDAQ:SNTI
+- [x] NASDAQ:HUHU
+- [x] NASDAQ:TAOP
