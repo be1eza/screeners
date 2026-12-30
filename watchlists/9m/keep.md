@@ -1037,3 +1037,4 @@ reset: false
 - [x] NASDAQ:SNTI
 - [x] NASDAQ:HUHU
 - [x] NASDAQ:TAOP
+- [x] NASDAQ:DFLI
