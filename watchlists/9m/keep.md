@@ -1038,3 +1038,10 @@ reset: false
 - [x] NASDAQ:HUHU
 - [x] NASDAQ:TAOP
 - [x] NASDAQ:DFLI
+- [x] NYSE:HBM
+- [x] AMEX:TGB
+- [x] AMEX:COPR
+- [x] NASDAQ:INTZ
+- [x] NASDAQ:CPOP
+- [x] NASDAQ:OXBR
+- [x] NASDAQ:CYN
